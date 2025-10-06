@@ -1,0 +1,1 @@
+This is for practice and not a real post. This is entirely for a school assignment and a test of using AI to help create dashboards that organize and personalize information for myself. This is a Content Mockup and should not be considered a shipped product!
