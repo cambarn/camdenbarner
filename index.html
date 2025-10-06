@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Camden Barner - Master's candidate in Accounting and MIS with expertise in SQL, Python, Tableau, and business intelligence.">
+    <meta property="og:title" content="Camden Barner - Accounting & MIS Professional">
+    <meta property="og:description" content="Master's candidate specializing in database management, business intelligence, and systems analysis.">
+    <meta property="og:type" content="website">
+    <title>Camden Barner | Accounting & MIS Professional</title>
+    
+    <style>
+        :root {
+            --primary: #0F3D5E;
+            --accent: #E7A33E;
+            --bg-light: #ffffff;
+            --bg-gray: #f5f5f5;
+            --text-dark: #1a1a1a;
+            --text-gray: #4a4a4a;
+            --border: #e0e0e0;
+        }
+        
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-light: #1a1a1a;
+                --bg-gray: #2a2a2a;
+                --text-dark: #f5f5f5;
+                --text-gray: #c0c0c0;
+                --border: #404040;
+            }
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, #1a5a7f 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        header .role {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            opacity: 0.95;
+        }
+        
+        header .tagline {
+            font-size: 1rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+            line-height: 1.5;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .social-links a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border: 2px solid rgba(255,255,255,0.3);
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            font-size: 0.95rem;
+        }
+        
+        .social-links a:hover {
+            background: rgba(255,255,255,0.1);
+            border-color: white;
+            transform: translateY(-2px);
+        }
+        
+        section {
+            padding: 60px 20px;
+        }
+        
+        section:nth-child(even) {
+            background-color: var(--bg-gray);
+        }
+        
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: var(--primary);
+            text-align: center;
+        }
+        
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .skill-category {
+            background: var(--bg-light);
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .skill-category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .skill-category h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+        
+        .skill-category ul {
+            list-style: none;
+        }
+        
+        .skill-category li {
+            padding: 5px 0;
+            color: var(--text-gray);
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .project-card {
+            background: var(--bg-light);
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        
+        .project-image {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, var(--primary) 0%, #1a5a7f 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+            font-weight: 700;
+        }
+        
+        .project-content {
+            padding: 25px;
+        }
+        
+        .project-card h3 {
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+        
+        .project-card p {
+            color: var(--text-gray);
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+        
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+        
+        .tag {
+            background: var(--accent);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        
+        .experience-timeline {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .experience-item {
+            background: var(--bg-light);
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--accent);
+        }
+        
+        .experience-item h3 {
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+        
+        .experience-meta {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+        
+        .experience-item ul {
+            margin-left: 20px;
+            color: var(--text-gray);
+        }
+        
+        .experience-item li {
+            margin-bottom: 8px;
+        }
+        
+        .contact-info {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .contact-info p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            color: var(--text-gray);
+        }
+        
+        .contact-links {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .contact-links a {
+            background: var(--primary);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+        
+        .contact-links a:hover {
+            background: #1a5a7f;
+            transform: translateY(-2px);
+        }
+        
+        footer {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            header .role {
+                font-size: 1.1rem;
+            }
+            
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Camden Barner</h1>
+            <p class="role">Accounting & MIS Professional</p>
+            <p class="tagline">Master's candidate with hands-on experience in database management, business intelligence, and systems analysis. Skilled in SQL, Python, and Tableau with a proven ability to bridge technical solutions and business needs.</p>
+            <div class="social-links">
+                <a href="mailto:cbarner@arizona.edu" aria-label="Email Camden">Email</a>
+                <a href="http://www.linkedin.com/in/camden-barner" target="_blank" rel="noopener" aria-label="LinkedIn Profile">LinkedIn</a>
+                <a href="https://github.com/cambarn" target="_blank" rel="noopener" aria-label="GitHub Profile">GitHub</a>
+                <a href="https://www.codecademy.com/profiles/cambarn" target="_blank" rel="noopener" aria-label="Codecademy Profile">Codecademy</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>I'm a Master's candidate in Accounting and Management Information Systems at the University of Arizona, combining financial expertise with technical proficiency. My background spans customer service, systems analysis, and business intelligence, allowing me to effectively troubleshoot technical issues, manage complex databases, and communicate solutions to diverse audiences.</p>
+                <p>Currently pursuing Security+ certification while building hands-on projects in network security and database design. I bring a unique perspective that merges accounting precision with data-driven problem-solving.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Databases</h3>
+                    <ul>
+                        <li>Oracle SQL Developer</li>
+                        <li>MySQL</li>
+                        <li>ER Diagrams</li>
+                        <li>Microsoft Access</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>BI & Analytics</h3>
+                    <ul>
+                        <li>Tableau</li>
+                        <li>Python (Pandas, NumPy)</li>
+                        <li>MS Excel (Pivot Tables, VLOOKUP)</li>
+                        <li>Google Colab</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Network & Security</h3>
+                    <ul>
+                        <li>OSI Model</li>
+                        <li>Linux (Basic)</li>
+                        <li>Wireshark</li>
+                        <li>VPN Concepts</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">📊</div>
+                    <div class="project-content">
+                        <h3>Accounting Capstone Analysis</h3>
+                        <p>Analyzed and cleaned 10-K financial data to identify patterns and insights. Developed visualizations using Tableau and Excel to present findings on financial trends, KPIs, and forecasts to stakeholders.</p>
+                        <div class="tags">
+                            <span class="tag">Excel</span>
+                            <span class="tag">Tableau</span>
+                            <span class="tag">Financial Analysis</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">🗄️</div>
+                    <div class="project-content">
+                        <h3>Bookstore Database System</h3>
+                        <p>Designed and implemented a normalized relational database for a simulated bookstore. Developed complex SQL queries using JOINs and aggregate functions to generate reports and support data-driven decision-making.</p>
+                        <div class="tags">
+                            <span class="tag">MySQL</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Database Design</span>
+                            <span class="tag">Lucidchart</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">🔐</div>
+                    <div class="project-content">
+                        <h3>Network Security Simulation</h3>
+                        <p>Building a virtual network environment to simulate system vulnerabilities and develop mitigation strategies. Creating a dashboard using Python to track network simulations and phishing campaign metrics.</p>
+                        <div class="tags">
+                            <span class="tag">Linux</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Cisco</span>
+                            <span class="tag">Security</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2>Experience</h2>
+            <div class="experience-timeline">
+                <div class="experience-item">
+                    <h3>Accounting Assistant</h3>
+                    <p class="experience-meta">Christina Granillo CPA Office | Tucson, AZ | Feb 2023 - Present</p>
+                    <ul>
+                        <li>Organized 300+ state and federal tax documents with exceptional attention to detail and data accuracy</li>
+                        <li>Prepared financial statements using Excel and accounting software, strengthening analytical and problem-solving skills</li>
+                        <li>Maintained confidentiality and implemented data governance practices for secure handling of sensitive client information</li>
+                        <li>Validated and reconciled financial data using structured processes, demonstrating database management and data integrity expertise</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item">
+                    <h3>Student Intern</h3>
+                    <p class="experience-meta">Eller College of Management | Tucson, AZ | May 2023 - Dec 2024</p>
+                    <ul>
+                        <li>Coordinated with Eller departments to organize monthly engagement data for donor gifts</li>
+                        <li>Compiled 25+ impact reports for various gifts and funds, ensuring accuracy and clarity for stakeholders</li>
+                        <li>Gained hands-on experience with database queries through UA Lynx Database, data validation, and reporting tools</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item">
+                    <h3>Student Assistant</h3>
+                    <p class="experience-meta">ACE Team | University of Arizona Foundation | Tucson, AZ | Oct 2021 - May 2023</p>
+                    <ul>
+                        <li>Trained in UA Lynx database systems and alumni digital platforms, enhancing database management skills</li>
+                        <li>Supported Giving Day efforts by handling customer service inquiries from alumni and donors, contributing to nearly $9M in fundraising across 2022 and 2023</li>
+                        <li>Documented alumni interactions and campaign outcomes, strengthening information management capabilities</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <div class="contact-info">
+                <h2>Get In Touch</h2>
+                <p>I'm always interested in new opportunities and collaborations. Feel free to reach out!</p>
+                <div class="contact-links">
+                    <a href="mailto:cbarner@arizona.edu">Email Me</a>
+                    <a href="http://www.linkedin.com/in/camden-barner" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://github.com/cambarn" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Camden Barner. Built with focus on accessibility and performance.</p>
+        </div>
+    </footer>
+</body>
+</html>
